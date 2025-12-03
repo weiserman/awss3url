@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_RAP_S3_CONN'
+@MappingRole: true
+define role ZR_RAP_S3_CONN {
+  grant select on ZR_RAP_S3_CONN
+  where TRUE;
+}
