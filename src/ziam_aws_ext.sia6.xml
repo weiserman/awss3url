@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SIA6" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SIA6>
+    <MAIN_OBJECT>
+     <NAME>ZIAM_AWS_EXT</NAME>
+     <TYPE>SIA6</TYPE>
+     <DESCRIPTION>IAM BSP Link</DESCRIPTION>
+     <RESPONSIBLE>CB9980000000</RESPONSIBLE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <MASTER_SYSTEM>AB1</MASTER_SYSTEM>
+     <PACKAGE_REF>
+      <PACKAGE_NAME>ZPNP_AWS</PACKAGE_NAME>
+     </PACKAGE_REF>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </MAIN_OBJECT>
+    <APP_ID>ZIAM_AWS_EXT</APP_ID>
+    <APP_TYPE>EXT</APP_TYPE>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+    <UI_APP_ID>ZAWSATTA_UI5R</UI_APP_ID>
+    <SERVICE>
+     <item>
+      <REL_NAME>ZUI_RAP_S3_CONN_O4</REL_NAME>
+      <REL_TYPE>G4BA</REL_TYPE>
+      <APP_ID>ZIAM_AWS_EXT</APP_ID>
+      <SRVC_NAME>DD16EB8A12762C7AEB872BEA6407B4</SRVC_NAME>
+      <SRVC_TYPE>HT</SRVC_TYPE>
+      <UIAD_SRC>ZAWSATTA_UI5R</UIAD_SRC>
+      <TEXT>Service Binding for ZUI_RAP_S3_CONN_O4</TEXT>
+      <TYPE_TEXT>OData V4</TYPE_TEXT>
+     </item>
+    </SERVICE>
+    <AUTH>
+     <item>
+      <AUTH_OBJECT>ZAWSREGION</AUTH_OBJECT>
+      <STATUS>G</STATUS>
+      <TEXT>ZAWSREGION</TEXT>
+      <AUTH_ITEM>
+       <item>
+        <UUID>hh1C6psdH+C0pHyu8DFyPg==</UUID>
+        <AUTH_OBJECT>ZAWSREGION</AUTH_OBJECT>
+        <AUTH_OBJECT_INSTANCE>0001</AUTH_OBJECT_INSTANCE>
+        <TEXT>ZAWSREGION</TEXT>
+        <STATUS>G</STATUS>
+        <VALUES>
+         <item>
+          <FIELD>ZAWSREGION</FIELD>
+          <VALUES>
+           <item>
+            <UUID>hh1C6psdH+C0pchgfooyPg==</UUID>
+           </item>
+          </VALUES>
+          <TEXT>AWS Region</TEXT>
+          <STATUS>U</STATUS>
+         </item>
+         <item>
+          <FIELD>ACTVT</FIELD>
+          <TEXT>Activity</TEXT>
+          <STATUS>G</STATUS>
+          <IS_ACTVT>X</IS_ACTVT>
+         </item>
+        </VALUES>
+       </item>
+      </AUTH_ITEM>
+     </item>
+    </AUTH>
+    <PUBLISH_STATUS>p</PUBLISH_STATUS>
+   </SIA6>
+  </asx:values>
+ </asx:abap>
+</abapGit>

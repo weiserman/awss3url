@@ -1,6 +1,0 @@
-@EndUserText.label: 'ZC_RAP_S3_CONN'
-@MappingRole: true
-define role ZC_RAP_S3_CONN {
-  grant select on ZC_RAP_S3_CONN
-  where INHERITING CONDITIONS FROM ENTITY ZR_RAP_S3_CONN REPLACING { ROOT WITH _BaseEntity };
-}

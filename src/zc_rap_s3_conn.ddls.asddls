@@ -1,14 +1,14 @@
 @Metadata.allowExtensions: true
 @Metadata.ignorePropagatedAnnotations: true
-@Endusertext: {
-  Label: '###GENERATED Core Data Service Entity'
+@EndUserText: {
+  label: '###GENERATED Core Data Service Entity'
 }
-@Objectmodel: {
-  Sapobjectnodetype.Name: 'ZRAP_S3_CONN'
+@ObjectModel: {
+  sapObjectNodeType.name: 'ZRAP_S3_CONN'
 }
-@AccessControl.authorizationCheck: #MANDATORY
+@AccessControl.authorizationCheck: #CHECK
 define root view entity ZC_RAP_S3_CONN
-  provider contract TRANSACTIONAL_QUERY
+  provider contract transactional_query
   as projection on ZR_RAP_S3_CONN
   association [1..1] to ZR_RAP_S3_CONN as _BaseEntity on $projection.UUID = _BaseEntity.UUID
 {
@@ -17,25 +17,26 @@ define root view entity ZC_RAP_S3_CONN
   Filename,
   S3Arn,
   S3Url,
+  S3Region,
   Mimetype,
   @Semantics: {
-    User.Createdby: true
+    user.createdBy: true
   }
   CreatedBy,
   @Semantics: {
-    Systemdatetime.Createdat: true
+    systemDateTime.createdAt: true
   }
   CreatedAt,
   @Semantics: {
-    User.Lastchangedby: true
+    user.lastChangedBy: true
   }
   LastChangedBy,
   @Semantics: {
-    Systemdatetime.Lastchangedat: true
+    systemDateTime.lastChangedAt: true
   }
   LastChangedAt,
   @Semantics: {
-    Systemdatetime.Localinstancelastchangedat: true
+    systemDateTime.localInstanceLastChangedAt: true
   }
   LocalLastChangedAt,
   _BaseEntity

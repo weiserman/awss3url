@@ -1,0 +1,7 @@
+@EndUserText.label: 'Show only attachements in EAST region'
+@MappingRole: true
+define role ZAC_AWS_ROOT {
+    grant select on ZR_RAP_S3_CONN
+     where ( S3Region ) = aspect pfcg_auth( ZAWSREGION, ZAWSREGION ); 
+                        
+}

@@ -1,15 +1,16 @@
-@AccessControl.authorizationCheck: #MANDATORY
+@AccessControl.authorizationCheck: #CHECK
 @Metadata.allowExtensions: true
 @ObjectModel.sapObjectNodeType.name: 'ZRAP_S3_CONN'
 @EndUserText.label: '###GENERATED Core Data Service Entity'
 define root view entity ZR_RAP_S3_CONN
-  as select from ZRAP_S3_CONN
+  as select from zrap_s3_conn
 {
   key uuid as UUID,
   attachment_id as AttachmentID,
   filename as Filename,
   s3_arn as S3Arn,
   s3_url as S3Url,
+  s3_region as S3Region,
   mimetype as Mimetype,
   @Semantics.user.createdBy: true
   created_by as CreatedBy,

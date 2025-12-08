@@ -26,6 +26,8 @@ authorization master( global )
   update;
   delete;
 
+  action openS3Url result [1] $self;
+
   draft action Activate optimized;
   draft action Discard;
   draft action Edit;
@@ -39,6 +41,7 @@ authorization master( global )
     Filename = filename;
     S3Arn = s3_arn;
     S3Url = s3_url;
+    S3Region = s3_region;
     Mimetype = mimetype;
     CreatedBy = created_by;
     CreatedAt = created_at;

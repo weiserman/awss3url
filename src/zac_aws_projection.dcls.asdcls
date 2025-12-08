@@ -1,0 +1,6 @@
+@EndUserText.label: 'Projection inherits root region check'
+@MappingRole: true
+define role ZAC_AWS_PROJECTION {
+  grant select on ZC_RAP_S3_CONN
+    where inheriting conditions from entity ZR_RAP_S3_CONN;
+}

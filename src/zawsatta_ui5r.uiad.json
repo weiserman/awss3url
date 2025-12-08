@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "AWS Attachments",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "S3 Attachments"
+  },
+  "ui5AppDetails": {
+    "appId": "zawsmodule"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DFFD71E7E1A376DF0AD8E18828C68A5BEE5BD734_TM",
+    "semanticObject": "Attachments",
+    "action": "View",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DFFD71E7E1A376DF0AD8E18828C68A5BEE5BD734_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "S3 Attachments"
+      }
+    }
+  ]
+}
