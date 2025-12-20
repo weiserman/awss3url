@@ -1,0 +1,4 @@
+@EndUserText.label: 'SQL Service Definition'
+define service ZSQL_RAP_S3_SQL {
+  expose ZR_RAP_S3_CONN as Attachments;
+}

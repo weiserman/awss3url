@@ -37,7 +37,7 @@ annotate view ZC_RAP_S3_CONN with
         position: 20,
         type: #DATAPOINT_REFERENCE,
         targetQualifier: 'Filename'
-      }      
+      }
   ]
   @UI.identification: [{
     position: 10,

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SRVB" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SRVB>
+    <METADATA>
+     <NAME>ZSQL_ATTACHMENTS_SQL</NAME>
+     <TYPE>SRVB/SVB</TYPE>
+     <DESCRIPTION>ODBC for Attachments</DESCRIPTION>
+     <LANGUAGE>EN</LANGUAGE>
+     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </METADATA>
+    <CONTENT>
+     <BIND_TYPE_IMPL>
+      <NAME>ZSQL_ATTACHMENTS_SQL</NAME>
+     </BIND_TYPE_IMPL>
+     <BIND_TYPE>SQL</BIND_TYPE>
+     <BIND_TYPE_CATEGORY>1</BIND_TYPE_CATEGORY>
+     <SERVICES>
+      <item>
+       <SERVICE_NAME>ZSQL_ATTACHMENTS_SQL</SERVICE_NAME>
+       <SERVICE_CONTENT>
+        <item>
+         <SERVICE_VERSION>0001</SERVICE_VERSION>
+         <RELEASE_STATE>NOT_RELEASED</RELEASE_STATE>
+         <SRVD_REF>
+          <URI>/sap/bc/adt/ddic/srvd/sources/zsql_rap_s3_sql</URI>
+          <TYPE>SRVD/SRV</TYPE>
+          <NAME>ZSQL_RAP_S3_SQL</NAME>
+         </SRVD_REF>
+         <BIND_TYPE_DATA>
+          <CONTENT>
+           <CONTENT_TYPE>application/vnd.sap.adt.businessservices.sql.v1+json</CONTENT_TYPE>
+           <ENCODING>base64</ENCODING>
+           <DATA>ewogICJoZWFkZXIiOiB7CiAgICAiZXh0ZXJuYWxTZXJ2aWNlTmFtZSI6ICJaU1FMX0FUVEFDSE1FTlRTX1NRTCIsCiAgICAiYXV0aG9yaXphdGlvbkRlZmF1bHRzIjogIjYyQzdGRDlDNEE0OTM1MUVDQjBBQjI4NTRENjBFREhUIgogIH0sCiAgImVuYWJsZWRPcGVyYXRpb25zIjogewogICAgImVuYWJsZWRGb3JTZWxlY3QiOiB0cnVlCiAgfQp9</DATA>
+          </CONTENT>
+         </BIND_TYPE_DATA>
+        </item>
+       </SERVICE_CONTENT>
+      </item>
+     </SERVICES>
+    </CONTENT>
+    <CONTRACT>C2</CONTRACT>
+    <RELEASE_SUPPORTED>true</RELEASE_SUPPORTED>
+    <BINDING_CREATED>true</BINDING_CREATED>
+   </SRVB>
+  </asx:values>
+ </asx:abap>
+</abapGit>
